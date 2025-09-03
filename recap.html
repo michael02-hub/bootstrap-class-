@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes name {
+            from{/*starting style*/}
+            to{/*ending style*/}
+        }
+        @keyframes animationName {
+            0%{/*starting style*/}
+            50%{/*middle style*/}
+            100%{/*ending style*/}
+        }
+        .element{
+            animation: animationName 2s ease infinite 1s;
+            animation-name: bounce;
+            animation-duration: 2s;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+            animation-delay: 1s;
+            animation-direction: alternate;
+        }
+        .move{
+            width: 50px;
+            height: 50px;
+            background: red;
+            border-radius: 50%;
+            animation: move 1s ease-in-out infinite;
+        }
+        .bounce{
+            width: 50px;
+            height: 50px;
+            background: black;
+            border: 2px dotted blue;
+            border-radius: 50%;
+            animation: bounce 1s ease-in-out 2;
+        }
+        .movement{
+            width: 50px;
+            height: 50px;
+            background: black;
+            border: 2px dotted blue;
+            border-radius: 50%;
+            animation: movement 1s ease-in-out infinite;
+        }
+        .spin{
+            width: 50px;
+            height: 50px;
+            background: black;
+            border: 2px dotted blue;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes move {
+            from{
+                transform: translate(0);
+                background-color: blue;
+            }
+            to{
+                transform: translate(200px);
+                background-color: purple;
+            }
+        }
+        @keyframes bounce {
+            0%, 100%{
+                transform: translateY(0);
+            }
+            50%{
+                transform: translateY(-50px);
+            }
+        }
+        @keyframes movement {
+            from{
+                opacity: 0;
+            }
+            to{
+               opacity: 1;
+            }
+        }
+        @keyframes spin {
+            from{transform: rotateZ(0deg);}
+            to{
+                transform: rotateZ(360deg);
+            }
+            
+        }
+        .shake{
+            width: 50px;
+            height: 50px;
+            background: gray;
+            border: 2px dotted teal;
+            animation: shake 0.5s ease-in-out infinite;
+        }
+        @keyframes shake {
+            0%, 100%{transform: translateX(0);}
+            25%{transform: translateX(-5px);}
+            50%{transition: translateX(5px);}
+            75%{transform: translateX(-5px);}
+            
+        }
+        .pulse{
+            width: 50px;
+            height: 50px;
+            background: brown;
+            border: 2px dotted gray;
+            animation: pulse 1s ease-in-out infinite;
+        }
+        @keyframes pulse {
+            0%, 100%{transform: scale(1);}
+            50%{transform: scale(0.5);}
+        }
+        .skew{
+            width: 50px;
+            height: 50px;
+            background: black;
+            animation: skew 1s linear infinite;
+        }
+        @keyframes skew {
+            0%{
+                transform: skew(20deg);
+            }
+        }
+        .box{
+            width: 50px;
+            height: 50px;
+            background: coral;
+            animation: transformAll 4s ease-in-out infinite;
+        }
+        @keyframes transformAll {
+            0%{transform: translate(0, 0) rotate(0deg) scale(1) skew(0deg, 0deg);}
+            25%{transform: translate(50px, -50px) rotate(90deg) scale(1.2) skew(5deg, 5deg);}
+            50%{transform: translate(0, -100px) rotate(180deg) scale(0.8) skew(-5deg, -5deg);}
+            75%{transform: translate(-50px, -50px) rotate(270deg) scale(1.3) skew(8deg, -8deg);}
+            100%{transform: translate(0, 0) rotate(360deg) scale(1) skew(0deg, 0deg);}
+        }
+    </style>
+</head>
+<body>
+    <div class="bounce"></div>
+    <div class="move"></div>
+    <div class="movement"></div><br><br>
+    <div class="spin"></div>
+    <div class="shake"></div>
+    <div class="pulse"></div>
+    <div class="skew"></div>
+    <div class="box transform-all"></div>
+    
+</body>
+</html>

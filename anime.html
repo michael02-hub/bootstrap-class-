@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .header {
+            border: 1px double gray;
+            min-height: 600px;
+            width: 80%;
+            margin: auto;
+        }
+
+        .rec {
+            margin: 20px;
+            padding: 20px;
+            background-color: #92B901;
+            color: white;
+            font-family: "Arial Black";
+            font-size: 20px;
+            width: 100px;
+            text-align: center;
+            border-radius: 10px;
+            animation: movement 10s infinite;
+        }
+
+
+        .container {
+            border: 1px double gray;
+            min-height: 600px;
+            width: 80%;
+            margin: auto;
+            position: relative;
+        }
+
+        .dee {
+            margin: 20px;
+            padding: 20px;
+            background-color: #92B901;
+            color: white;
+            font-family: "Arial Black";
+            font-size: 20px;
+            width: 100px;
+            text-align: center;
+            border-radius: 10px;
+            animation: movements 1s infinite;
+        }
+
+        .love {
+            margin: 20px;
+            padding: 20px;
+            background-color: #92B901;
+            color: white;
+            font-family: "Arial Black";
+            font-size: 20px;
+            width: 100px;
+            height: 100px;
+            text-align: center;
+            border: 2px dotted red;
+            border-radius: 50px;
+            animation: movements 5s infinite;
+
+        }
+
+        .you {
+            margin: 20px;
+            padding: 20px;
+            background-color: #92B901;
+            color: white;
+            font-family: "Arial Black";
+            font-size: 20px;
+            width: 100px;
+            text-align: center;
+            border-radius: 10px;
+            animation: moving 1s infinite;
+
+        }
+
+        @keyframes movement {
+            0% {
+                background-color: yellow;
+                transform: rotateX(320deg);
+
+            }
+
+            10% {
+                transform: translateX(800px);
+                background-color: white;
+                color: black;
+            }
+
+            50% {
+                background-color: skyblue;
+                color: white;
+                transform: translate(450px, 410px);
+            }
+
+            100% {
+                background-color: red;
+                color: white;
+                transform: translate(0px);
+            }
+        }
+
+        @keyframes movements {
+            0% {
+                background-color: yellow;
+                transform: rotate(120deg);
+
+            }
+
+            10% {
+                transform: translateX(800px);
+                background-color: white;
+                color: black;
+            }
+
+            50% {
+                background-color: skyblue;
+                color: white;
+                transform: translate(250px, 210px);
+            }
+
+            100% {
+                background-color: black;
+                color: white;
+                transform: translate(0px);
+            }
+
+        }
+
+        @keyframes moving {
+            from {
+                transform: rotateX(320deg);
+
+            }
+
+            to {
+                transform: translateX(100px);
+            }
+        }
+
+        .box {
+            width: 75px;
+            height: 200px;
+            margin: auto;
+            border-radius: 20px;
+            background-color: black;
+            position: relative;
+
+        }
+
+        .dot {
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background-color: yellow;
+            margin: 5px auto;
+        }
+
+        .box2 {
+            width: 75px;
+            height: 200px;
+            margin: 10px auto;
+            border: 5px solid yellow;
+            border-radius: 20px;
+            background-color: yellow;
+        }
+
+        .dot2 {
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background-color: black;
+            margin: 5px auto;
+            animation: move 2s infinite;
+        }
+
+        .box:hover .dot {
+            animation: moves 2s infinite;
+        }
+
+        @keyframes moves {
+            0% {
+                position: absolute;
+                left: 40%;
+                top: 0%;
+            }
+
+            100% {
+                position: absolute;
+                top: 90%;
+                left: 40%;
+            }
+
+        }
+
+        @keyframes move {
+            0% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(170px);
+            }
+        }
+
+        div {
+            height: 50px;
+            margin: 0 auto;
+        }
+
+        .red {
+            background-color: red;
+            width: 30px;
+        }
+
+        .orange {
+            background-color: orange;
+            width: 60px;
+        }
+
+        .yellow {
+            background-color: yellow;
+            width: 90px;
+        }
+
+        .green {
+            background-color: green;
+            width: 120px;
+        }
+
+        .blue {
+            background-color: blue;
+            width: 150px;
+        }
+
+        .indigo {
+            background-color: indigo;
+            width: 180px;
+        }
+
+        .violet {
+            background-color: violet;
+            width: 210px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div class="rec">css</div>
+        <div class="dee">Dee</div>
+        <div class="love">luv</div>
+        <div class="rec">you</div>
+        <div class="dee">Bina</div>
+        <div class="love">luv</div>
+        <div class="you">you</div>
+        <div class="dee">Oma</div>
+        <div class="you">luv</div>
+        <div class="you">you</div>
+    </div>
+    <hr>
+    <div class="container">
+        <div class="box">
+            <div class="dot"></div>
+        </div>
+        <div class="box2">
+            <div class="dot2"></div>
+        </div>
+    </div>
+    <div class="red"></div>
+    <div class="orange"></div>
+    <div class="yellow"></div>
+    <div class="green"></div>
+    <div class="blue"></div>
+    <div class="indigo"></div>
+    <div class="violet"></div>
+    <div></div>
+</body>
+
+</html>
